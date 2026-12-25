@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MingJian (明鑑 / 明鉴) — Privacy Policy & Support</title>
+  <style>
+    :root {
+      --paper: #faf7f0;
+      --card: #fffdf8;
+      --ink: #2b2620;
+      --muted: #7b7265;
+      --cinnabar: #b8352a;
+      --line: #e5dccb;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Mincho ProN", Georgia, serif;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 24px; }
+    .brand { font-size: 22px; font-weight: 700; color: var(--cinnabar); }
+    .langs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .langs button {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .langs button.active { background: var(--cinnabar); color: #fff; border-color: var(--cinnabar); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+    h2 { margin-top: 0; font-size: 19px; color: var(--cinnabar); }
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+    a { color: var(--cinnabar); }
+    .foot { text-align: center; font-size: 12px; color: var(--muted); margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="brand">明鑑 · MingJian</div>
+      <div class="langs">
+        <button id="btn-zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+        <button id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button id="btn-zh-Hans" onclick="setLang('zh-Hans')">简体中文</button>
+      </div>
+    </div>
+
+    <!-- 繁體中文 -->
+    <div id="pane-zh-Hant" class="lang-pane">
+      <div class="card">
+        <h2>隱私權政策（Privacy Policy）</h2>
+        <p><strong>生效日期：2026年12月25日</strong></p>
+        <p><strong>1. 本地優先資料儲存：</strong>您在《明鑑》建立的生辰檔案、真太陽時參數、預測快照與對話紀錄預設均儲存在您 iPhone 本機的 SwiftData 沙盒資料庫中。卸載應用程式或於「設定 → 一鍵清空所有本地檔案與對話資料」即可徹底刪除。</p>
+        <p><strong>2. 感測器與位置權限：</strong>AirPods 頭部姿態與機身陀螺儀資料僅於您主動進入六爻/梅花起卦頁面時在記憶體即時取樣，絕不背景錄製或上傳。電子羅盤朝向僅在「吉神羅盤」開啟時讀取，不記錄背景 GPS 軌跡。</p>
+        <p><strong>3. 雲端 AI 推演與第三方大模型授權：</strong>首次使用雲端 AI 分析前，應用會彈出顯式授權確認。僅在您點擊同意並主動發起 AI 推演時，所選命盤之干支結構、評分參數、您勾選允許注入的背景備註與提問內容才會透過加密 HTTPS 傳送至雲端推理網關（Google Gemini API 或您自訂之 API）即時生成回覆。資料絕不用於廣告追蹤或出售予第三方，您可隨時於「設定」撤回授權。</p>
+      </div>
+      <div class="card">
+        <h2>技術支援與聯絡我們（Support）</h2>
+        <p>如遇訂閱恢復、排盤校準或功能建議，請隨時發送郵件至：<a href="mailto:yuzhaojin196@gmail.com">yuzhaojin196@gmail.com</a>（我們將於 24–48 小時內回覆）。</p>
+      </div>
+    </div>
+
+    <!-- English -->
+    <div id="pane-en" class="lang-pane">
+      <div class="card">
+        <h2>Privacy Policy</h2>
+        <p><strong>Effective Date: December 25, 2026</strong></p>
+        <p><strong>1. Local-First Data Architecture:</strong> Birth profiles, True Solar Time parameters, prediction snapshots, and chat history created in MingJian are stored locally on your device using Apple SwiftData. You can permanently erase all local records anytime via <em>Settings &gt; Erase All Local Profiles &amp; History</em> or by uninstalling the app.</p>
+        <p><strong>2. Motion &amp; Compass Sensors:</strong> AirPods head motion and iPhone gyroscope sensors are sampled strictly in volatile memory while casting I Ching hexagrams and never leave your device. Compass heading is read only while the Auspicious Compass screen is active; background location is never tracked.</p>
+        <p><strong>3. Cloud AI &amp; Third-Party LLM Consent:</strong> Before your first Cloud AI request, MingJian requests explicit user consent. Only after consent and upon your active request, the selected chart's stem-branch structure, deterministic score parameters, optional context notes you enabled, and your prompt are sent over encrypted HTTPS to our cloud inference gateway (Google Gemini API) or your user-configured provider solely to stream the response. Data is never used for ad tracking or sold to third parties. You may revoke consent anytime in Settings.</p>
+      </div>
+      <div class="card">
+        <h2>Customer Support</h2>
+        <p>For subscription assistance, bug reports, or feedback, contact us at <a href="mailto:yuzhaojin196@gmail.com">yuzhaojin196@gmail.com</a>. We respond within 24–48 hours.</p>
+      </div>
+    </div>
+
+    <!-- 日本語 -->
+    <div id="pane-ja" class="lang-pane">
+      <div class="card">
+        <h2>プライバシーポリシー</h2>
+        <p><strong>発効日：2026年12月25日</strong></p>
+        <p><strong>1. ローカルファーストのデータ保護：</strong>『明鑑』に登録された生辰プロフィール、真太陽時パラメータ、予測検証ノート、およびチャット履歴は端末内のSwiftDataに保存されます。「設定 → 全データを完全消去」またはアプリのアンインストールにより完全に削除できます。</p>
+        <p><strong>2. センサーおよびコンパス権限：</strong>AirPodsヘッドモーションおよびジャイロセンサーの計測値は立卦画面でのみ端末メモリ内で処理され、外部へ送信されません。電子コンパス方位は「吉神羅盤」表示中のみ参照します。</p>
+        <p><strong>3. クラウドAI推命と外部LLMへの同意：</strong>初回AI分析の前に明示的な同意画面を表示します。同意のうえAI推命を実行した際のみ、四柱干支構造・スコア数値・任意背景メモおよび質問文が暗号化HTTPS通信で公式クラウドゲートウェイ（Google Gemini API）またはユーザー指定APIへ送信され、回答生成のみに利用されます（広告トラッキング・第三者販売は一切行いません）。設定からいつでも同意を撤回可能です。</p>
+      </div>
+      <div class="card">
+        <h2>サポート・お問い合わせ</h2>
+        <p>ご購入の復元、不具合のご報告、ご要望は <a href="mailto:yuzhaojin196@gmail.com">yuzhaojin196@gmail.com</a> までご連絡ください（24〜48時間以内に返信いたします）。</p>
+      </div>
+    </div>
+
+    <!-- 简体中文 -->
+    <div id="pane-zh-Hans" class="lang-pane">
+      <div class="card">
+        <h2>隐私政策</h2>
+        <p><strong>生效日期：2026年12月25日</strong></p>
+        <p><strong>1. 本地优先存储：</strong>您在《明鉴》创建的生辰档案、真太阳时参数、断事笔记与对话历史默认保存在您本机的 SwiftData 数据库中。卸载应用或点击「设置 → 一键清空所有本地档案与对话数据」即可彻底物理清除。</p>
+        <p><strong>2. 传感器与方位权限：</strong>AirPods 头部姿态与机身陀螺仪仅在六爻/梅花起卦页面打开期间实时内存采样，绝不后台录制或上传。电子罗盘仅在「吉神罗盘」页面开启时读取朝向，不收集后台位置轨迹。</p>
+        <p><strong>3. 云端 AI 实时推演授权：</strong>首次发起云端 AI 解读前会单独请求您的明确同意；仅在您授权并主动发起推演时，当前所选命盘的干支结构、评分参数、允许注入的备注及提问文本才会通过加密 HTTPS 发送至云端推理网关（Google Gemini API 或您自定义的模型服务商）以生成实时回复，绝不用于跨应用广告追踪或出售给第三方，您可随时在「设置」中撤回授权。</p>
+      </div>
+      <div class="card">
+        <h2>技术支持与联系我们</h2>
+        <p>如需订阅协助、问题反馈或功能建议，请发送邮件至：<a href="mailto:yuzhaojin196@gmail.com">yuzhaojin196@gmail.com</a>（24–48 小时内回复）。</p>
+      </div>
+    </div>
+
+    <div class="foot">© 2026 MingJian. Astronomical Ephemeris &amp; Strategic BaZi Analytics.</div>
+  </div>
+  <script>
+    function setLang(code) {
+      document.querySelectorAll('.lang-pane').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.langs button').forEach(el => el.classList.remove('active'));
+      document.getElementById('pane-' + code).classList.add('active');
+      document.getElementById('btn-' + code).classList.add('active');
+    }
+    const nav = (navigator.language || 'en').toLowerCase();
+    if (nav.includes('hant') || nav.includes('tw') || nav.includes('hk') || nav.includes('mo')) setLang('zh-Hant');
+    else if (nav.startsWith('ja')) setLang('ja');
+    else if (nav.startsWith('zh')) setLang('zh-Hans');
+    else setLang('en');
+  </script>
+</body>
+</html>
